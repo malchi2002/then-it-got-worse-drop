@@ -1,0 +1,121 @@
+{
+ "id": "59-song",
+ "voices": {
+  "N": [
+   "el",
+   "TX3LPaxmHKxFdv7VOQHJ",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "N2lVS1w4EtoT3dr4eOWO",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro wrote a song about you?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. He grabs a guitar.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "X",
+   "This one's called: my bro, my everything.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Verse two is about your hairline. It's beautiful somehow.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day five. He performs it at the talent show.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day twelve. It's number one on the school group chat.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty. You write him one back.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "It's four words long. He played it at your birthday. On repeat.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Send this to your bro so he writes you a song.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "at": "1.8280833333333335",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "6.489875",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "9.748625",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "12.361541666666668",
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": "13.561541666666667",
+   "gain": 1.5
+  },
+  {
+   "type": "whoosh",
+   "at": "15.165416666666667",
+   "gain": 0.6
+  }
+ ]
+}
