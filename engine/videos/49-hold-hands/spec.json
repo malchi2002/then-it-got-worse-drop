@@ -1,0 +1,109 @@
+{
+ "id": "49-hold-hands",
+ "voices": {
+  "N": [
+   "el",
+   "TX3LPaxmHKxFdv7VOQHJ",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if you and your bro had to hold hands everywhere?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. You walk to school. Holding hands. Silently.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day three. Taking a test. One hand each.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day eight. Your crush walks by.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "You both wave. With the same hand.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day twenty. Honestly? It's kind of nice. He swings it a little.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty one. The rule is over. You can let go.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "Neither of you lets go.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Send this to the bro you would hold hands with.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "at": "2.6562916666666667",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "6.324083333333333",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "9.045625000000001",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "13.26475",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "17.518041666666665",
+   "gain": 0.6
+  }
+ ]
+}
