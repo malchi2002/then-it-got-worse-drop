@@ -1,0 +1,102 @@
+{
+ "id": "53-matching",
+ "voices": {
+  "N": [
+   "el",
+   "TX3LPaxmHKxFdv7VOQHJ",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if you and your bro had to match outfits every day?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. Same hoodie. Nobody notices.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day five. The teacher calls you the twins.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day twelve. You start finishing each other's sentences.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day twenty. You walk in sync. Without trying.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty. Your mom calls you by his name.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "He answers.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Tag the bro you would twin with.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "at": "2.711416666666667",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "5.428083333333333",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "7.989458333333332",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "11.150083333333333",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "14.509541666666665",
+   "gain": 0.6
+  }
+ ]
+}
