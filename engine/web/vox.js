@@ -203,6 +203,7 @@ const CASTS = {
   CRUSH: { skin: '#f0c29a', hoodie: '#8a5cf0', hair: 'bun', hairC: '#b5651d', seed: 33 },
   TEACH: { skin: '#f0c29a', hoodie: '#3a3d44', pants: '#2b2b30', hair: 'short', hairC: '#7a7a7a', seed: 41 },
   KID: { skin: '#8d5a3b', hoodie: '#f2b632', hair: 'short', hairC: '#1d1410', seed: 52, scale: 0.72 },
+  BROX: { skin: '#c99063', hoodie: '#d8342c', hair: 'short', hairC: '#2a1b12', pants: '#1f2330', seed: 9 },
   GUY: { skin: '#f0c29a', hoodie: '#3aa860', hair: 'cap', capC: '#d8342c', seed: 61 },
 };
 function buildProp(name) {
@@ -216,6 +217,10 @@ function buildProp(name) {
   if (name === 'tv') { B(1.6, 0.9, 0.08, 0x111111, 0, 0, 0); const s = mesh(new THREE.PlaneGeometry(1.5, 0.8), new THREE.MeshStandardMaterial({ color: 0x6fa0ff, emissive: 0x6fa0ff, emissiveIntensity: 1 })); s.position.z = 0.045; g.add(s); }
   if (name === 'board') { B(2.6, 1.2, 0.06, 0x1f4a32, 0, 0, 0); B(2.7, 0.08, 0.1, 0x8a5a32, 0, -0.62, 0.02); }
   if (name === 'bag') { B(0.5, 0.6, 0.3, 0x3a3a46); }
+  if (name === 'flowers') { B(0.06, 0.35, 0.06, 0x3aa860, 0, 0.17, 0); for (const [x, y, z, c] of [[0, 0.4, 0, 0xff4fb3], [0.08, 0.36, 0.03, 0xff9ad0], [-0.08, 0.37, -0.02, 0xffcf3a], [0.03, 0.42, -0.07, 0xff4f6a], [-0.05, 0.41, 0.07, 0xc07aff]]) B(0.09, 0.09, 0.09, c, x, y, z); B(0.18, 0.12, 0.18, 0xf2f2f2, 0, 0.12, 0); }
+  if (name === 'ring') { B(0.16, 0.12, 0.16, 0xd8342c, 0, 0, 0); B(0.08, 0.06, 0.03, 0xffd84a, 0, 0.09, 0); B(0.04, 0.04, 0.04, 0xbfe8ff, 0, 0.14, 0); }
+  if (name === 'letter') { B(0.3, 0.2, 0.01, 0xfff4e0, 0, 0, 0); B(0.08, 0.07, 0.015, 0xff4fb3, 0, 0, 0.005); }
+  if (name === 'guitar') { B(0.32, 0.4, 0.1, 0xc07a3a, 0, 0, 0); B(0.06, 0.55, 0.05, 0x5a3a22, 0, 0.45, 0); B(0.1, 0.1, 0.11, 0x2a1b12, 0, 0.05, 0.01); }
   if (name === 'cake') { B(0.5, 0.25, 0.5, 0xf2d0e0, 0, 0.125, 0); B(0.52, 0.04, 0.52, 0xe86fa8, 0, 0.26, 0); }
   return g;
 }
@@ -259,13 +264,19 @@ export function story(TL, ST) {
       if (p === 'facepalm') { g.armR.sh.rotation.x = -2.3; g.armR.el.rotation.x = -1.6; g.head.rotation.x = 0.25; }
       if (p === 'shrug') { g.armL.sh.rotation.z = 0.9; g.armR.sh.rotation.z = -0.9; g.armL.el.rotation.x = -1.2; g.armR.el.rotation.x = -1.2; }
       if (p === 'type') { g.sit(); g.armL.sh.rotation.x = -1.0; g.armR.sh.rotation.x = -1.0; g.armL.el.rotation.x = -0.6 + Math.sin(t * 30) * 0.08; g.armR.el.rotation.x = -0.6 + Math.cos(t * 30) * 0.08; g.head.rotation.x = 0.2; }
+      if (p === 'hug') { g.armL.sh.rotation.x = -1.3; g.armR.sh.rotation.x = -1.3; g.armL.sh.rotation.z = -0.5; g.armR.sh.rotation.z = 0.5; g.armL.el.rotation.x = -0.4; g.armR.el.rotation.x = -0.4; }
+      if (p === 'holdL') { g.armL.sh.rotation.z = 0.45; } if (p === 'holdR') { g.armR.sh.rotation.z = -0.45; }
+      if (p === 'give') { g.armR.sh.rotation.x = -1.2; g.armL.sh.rotation.x = -1.2; }
+      if (p === 'kneel') { g.legR.hp.rotation.x = -1.5; g.legR.kn.rotation.x = 1.5; g.legL.hp.rotation.x = 0.1; g.legL.kn.rotation.x = 1.4; g.hips.position.y = 0.45; g.armR.sh.rotation.x = -1.3; }
+      if (p === 'guitar') { g.sit(); g.armR.sh.rotation.x = -0.6; g.armR.el.rotation.x = -0.8 + Math.sin(t * 14) * 0.15; g.armL.sh.rotation.x = -1.0; g.armL.sh.rotation.z = -0.4; }
       if (p === 'shake') { g.root.position.x += Math.sin(t * 40) * 0.02; }
       if (c.prop) { const key = c.prop + '#' + idx + '#' + b.i; if (!props[key]) { props[key] = buildProp(c.prop); } const pr = props[key]; if (pr.parent !== sc) sc.add(pr); pr.visible = true;
-        if (p === 'lift') { pr.position.set(g.root.position.x, g.root.position.y + (2.05 + (c.propY || 0)) * s, g.root.position.z); pr.rotation.set(0, 0, 0); pr.scale.setScalar(c.propScale || 1); }
+        if ((p === 'give' || p === 'kneel') && !c.propAt) { const fx = Math.sin(g.root.rotation.y), fz = Math.cos(g.root.rotation.y); pr.position.set(g.root.position.x + fx * 0.45 * s, (p === 'kneel' ? 0.75 : 1.05) * s, g.root.position.z + fz * 0.45 * s); pr.rotation.set(0, g.root.rotation.y, 0); pr.scale.setScalar(c.propScale || 1); }
+        else if (p === 'lift') { pr.position.set(g.root.position.x, g.root.position.y + (2.05 + (c.propY || 0)) * s, g.root.position.z); pr.rotation.set(0, 0, 0); pr.scale.setScalar(c.propScale || 1); }
         else { pr.position.set(...(c.propAt || [g.root.position.x, 0, g.root.position.z + 0.6])); pr.scale.setScalar(c.propScale || 1); } }
       let face = c.face || 'neutral'; if (c.face2 && t > at(b, c.face2[0])) face = c.face2[1]; if (c.face3 && t > at(b, c.face3[0])) face = c.face3[1];
       g.face(face, g.blinkAt(t + idx), c.voice ? talkOf(c.voice, t) : 0);
-      const hy = p === 'sit' || p === 'sitphone' || p === 'type' ? 1.3 : 1.62; heads.push(V(g.root.position.x, g.root.position.y + hy * s, g.root.position.z));
+      const hy = p === 'sit' || p === 'sitphone' || p === 'type' || p === 'guitar' ? 1.3 : p === 'kneel' ? 1.15 : 1.62; heads.push(V(g.root.position.x, g.root.position.y + hy * s, g.root.position.z));
     });
     (b.props || []).forEach((pp, k) => { const key = 'P' + b.i + '_' + k; if (!props[key]) props[key] = buildProp(pp.p); const pr = props[key]; if (pr.parent !== sc) sc.add(pr); pr.visible = true; pr.position.set(...pp.at); pr.rotation.set(0, pp.ry || 0, 0); pr.scale.setScalar(pp.s || 1); });
     // camera
@@ -282,5 +293,9 @@ export function story(TL, ST) {
     days: B.filter(b => b.day).map(b => ({ t: b.lines[0].t, label: b.day, time: b.time })),
     texts: B.flatMap(b => (b.texts || []).map(x => ({ ...x, t: at(b, x.at || 'L0+0.3'), end: Math.min(b.t1 - 0.05, x.end ? at(b, x.end) : 999) }))),
     cta: { t: LINES.find(l => l.cta)?.t ?? 999, l1: ST.cta[0], l2: ST.cta[1] } };
-  const ov = voxOverlay(CFG, TL); L.makeFrame(shots, render, ov);
+  const ov0 = voxOverlay(CFG, TL);
+  const HB = B.filter(b => b.hearts).map(b => [b.t0, b.t1]);
+  function heart(x, y, sz, a) { ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = '#ff4fb3'; ctx.strokeStyle = '#3a0020'; ctx.lineWidth = sz * 0.12; ctx.beginPath(); ctx.moveTo(x, y + sz * 0.3); ctx.bezierCurveTo(x, y, x - sz * 0.5, y, x - sz * 0.5, y + sz * 0.3); ctx.bezierCurveTo(x - sz * 0.5, y + sz * 0.6, x, y + sz * 0.8, x, y + sz); ctx.bezierCurveTo(x, y + sz * 0.8, x + sz * 0.5, y + sz * 0.6, x + sz * 0.5, y + sz * 0.3); ctx.bezierCurveTo(x + sz * 0.5, y, x, y, x, y + sz * 0.3); ctx.fill(); ctx.stroke(); ctx.restore(); }
+  const ov = (t, s, lt) => { const hb = HB.find(([a, b]) => t >= a && t < b); if (hb && !window.__cover) { for (let i = 0; i < 9; i++) { const ph = ((t - hb[0]) * 0.35 + i / 9) % 1; heart(120 + ((i * 397) % 840), 1700 - ph * 1300, 60 + (i % 3) * 25, Math.sin(ph * Math.PI) * 0.85); } } ov0(t, s, lt); };
+  ov.cover = ov0.cover; L.makeFrame(shots, render, ov);
 }
