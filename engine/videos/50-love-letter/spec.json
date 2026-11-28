@@ -1,0 +1,102 @@
+{
+ "id": "50-love-letter",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro wrote you a love letter every single day?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. A letter under your door. Roses are red. You're my bro.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day five. It's in your locker. And your backpack. And your sandwich.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day twelve. They're getting really good. You cried a little.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day twenty. Your mom reads one out loud at dinner.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty. You finally write one back.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "He framed it.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Send this to your bro and wait for your letter.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "at": "2.7592083333333335",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "6.722583333333334",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "11.036125000000002",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "14.600250000000003",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "17.372458333333334",
+   "gain": 0.6
+  }
+ ]
+}
