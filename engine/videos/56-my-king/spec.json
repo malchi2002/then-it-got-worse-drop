@@ -1,0 +1,129 @@
+{
+ "id": "56-my-king",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro saved your contact as my king?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. You call him. His phone says: my king, with a crown.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day four. You call during class. The whole room sees it.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day nine. You check how he's saved in YOUR phone.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Bro two.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day ten. You fix it. You save him as: my prince.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty. He sees it.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "He's been walking two inches taller ever since.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Comment what you're saved as in your bro's phone.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "at": "2.2985",
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": "4.0985000000000005",
+   "gain": 1.5
+  },
+  {
+   "type": "whoosh",
+   "at": "8.065041666666668",
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": "9.265041666666667",
+   "gain": 1.5
+  },
+  {
+   "type": "whoosh",
+   "at": "11.157250000000001",
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": "14.185791666666667",
+   "gain": 1.5
+  },
+  {
+   "type": "whoosh",
+   "at": "14.652041666666667",
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": "16.852041666666665",
+   "gain": 1.5
+  },
+  {
+   "type": "whoosh",
+   "at": "17.73125",
+   "gain": 0.6
+  }
+ ]
+}
