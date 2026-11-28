@@ -1,0 +1,137 @@
+{
+ "id": "60-remembers",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "N2lVS1w4EtoT3dr4eOWO",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro remembered every little thing you ever said?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. You mention a snack you liked in fourth grade.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Next day, it's on your desk.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day five.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "X",
+   "You said your shoes hurt on March third. I got insoles.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day ten. He reminds your mom of your birthday. And your half birthday.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day twenty. You try to test him.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "X",
+   "You said that on a Tuesday. It was raining. You were sad. I wasn't.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty. You ask what he remembers most.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "X",
+   "The day you said I was your best friend.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "You don't remember saying it. He does.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "Tag the bro who remembers everything.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "at": "2.9690833333333333",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "7.880375",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "12.153416666666667",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "16.313",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "22.729666666666663",
+   "gain": 0.6
+  }
+ ]
+}
