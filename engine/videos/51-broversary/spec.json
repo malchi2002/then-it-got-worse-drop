@@ -1,0 +1,123 @@
+{
+ "id": "51-broversary",
+ "voices": {
+  "N": [
+   "el",
+   "TX3LPaxmHKxFdv7VOQHJ",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "N2lVS1w4EtoT3dr4eOWO",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro planned your one year bro-versary?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. He asks what day you met.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "He already knows. He's testing you.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day seven. He books a table for two. Candles.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "He made a slideshow.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "X",
+   "Slide forty. This is us at the bus stop.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day eight. Matching hoodies. They say BRO and BRO.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day three sixty five. You forgot.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "X",
+   "It's fine. I'll just plan year two by myself.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Tag your bro. Happy bro-versary.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "at": "2.3708333333333336",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "7.615875",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "10.653125000000001",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "14.552166666666668",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "18.014708333333335",
+   "gain": 0.6
+  }
+ ]
+}
