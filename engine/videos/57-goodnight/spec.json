@@ -1,0 +1,122 @@
+{
+ "id": "57-goodnight",
+ "voices": {
+  "N": [
+   "el",
+   "TX3LPaxmHKxFdv7VOQHJ",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro couldn't sleep without your goodnight text?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. You text him gn. He sleeps like a baby.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day four. You forget. He's still awake at three A.M.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day five. He's falling asleep on your shoulder in class.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day fifteen. You set four alarms. Just for goodnight.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty. He texts you goodnight first.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "Now you can't sleep.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Send this to your bro. And say goodnight.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "at": "2.83",
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": "3.83",
+   "gain": 1.5
+  },
+  {
+   "type": "whoosh",
+   "at": "6.365916666666666",
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": "8.565916666666666",
+   "gain": 1.5
+  },
+  {
+   "type": "whoosh",
+   "at": "9.790125",
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "at": "13.204041666666665",
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": "14.604041666666664",
+   "gain": 1.5
+  },
+  {
+   "type": "whoosh",
+   "at": "16.006708333333332",
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": "17.20670833333333",
+   "gain": 1.5
+  }
+ ]
+}
