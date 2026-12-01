@@ -10,7 +10,21 @@
   ],
   "X": [
    "el",
-   "N2lVS1w4EtoT3dr4eOWO",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
    {
     "speed": 1.1
    }
@@ -92,7 +106,7 @@
   ],
   [
    "N",
-   "Send this to your babe. Bro. Your bro.",
+   "Would you let him keep saying it? One or two.",
    {
     "cta": 1,
     "gap": 0.5,
@@ -100,36 +114,48 @@
    }
   ]
  ],
+ "cold": 0.8,
  "sfx": [
   {
    "type": "whoosh",
-   "at": "3.0703333333333336",
+   "at": "3.870333333333333",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "5.713041666666666",
+   "at": "6.177499999999998",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "9.639416666666667",
+   "at": "9.9495",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "11.5745",
+   "at": "11.884583333333333",
    "gain": 0.6
   },
   {
    "type": "pop",
-   "at": "12.3745",
+   "at": "12.684583333333332",
    "gain": 1.5
   },
   {
    "type": "whoosh",
-   "at": "13.784041666666667",
+   "at": "14.094125",
    "gain": 0.6
+  },
+  {
+   "type": "boom",
+   "at": "0.02",
+   "dur": 0.8,
+   "gain": 0.7
+  },
+  {
+   "type": "whoosh",
+   "at": "0.65",
+   "gain": 0.7
   }
  ]
 }
