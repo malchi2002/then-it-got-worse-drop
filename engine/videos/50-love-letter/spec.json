@@ -7,6 +7,27 @@
    {
     "speed": 1.1
    }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
   ]
  },
  "tail": 0.5,
@@ -64,7 +85,7 @@
   ],
   [
    "N",
-   "Send this to your bro and wait for your letter.",
+   "Would you write one back? One or two.",
    {
     "cta": 1,
     "gap": 0.5,
@@ -72,31 +93,43 @@
    }
   ]
  ],
+ "cold": 0.8,
  "sfx": [
   {
    "type": "whoosh",
-   "at": "2.7592083333333335",
+   "at": "3.5592083333333333",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "6.722583333333334",
+   "at": "7.5225833333333325",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "11.036125000000002",
+   "at": "11.836125",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "14.600250000000003",
+   "at": "15.40025",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "17.372458333333334",
+   "at": "18.17245833333333",
    "gain": 0.6
+  },
+  {
+   "type": "boom",
+   "at": "0.02",
+   "dur": 0.8,
+   "gain": 0.7
+  },
+  {
+   "type": "whoosh",
+   "at": "0.65",
+   "gain": 0.7
   }
  ]
 }
