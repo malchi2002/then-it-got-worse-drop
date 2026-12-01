@@ -3,14 +3,28 @@
  "voices": {
   "N": [
    "el",
-   "TX3LPaxmHKxFdv7VOQHJ",
+   "9F4C8ztpNUmXkdDDbz3J",
    {
     "speed": 1.1
    }
   ],
   "X": [
    "el",
-   "N2lVS1w4EtoT3dr4eOWO",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
    {
     "speed": 1.1
    }
@@ -85,7 +99,7 @@
   ],
   [
    "N",
-   "Tag your bro. Happy bro-versary.",
+   "Do you know your bro-versary? One or two.",
    {
     "cta": 1,
     "gap": 0.5,
@@ -93,31 +107,43 @@
    }
   ]
  ],
+ "cold": 0.8,
  "sfx": [
   {
    "type": "whoosh",
-   "at": "2.3708333333333336",
+   "at": "3.5687083333333334",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "7.615875",
+   "at": "7.783916666666666",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "10.653125000000001",
+   "at": "10.765208333333334",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "14.552166666666668",
+   "at": "14.285375000000002",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "18.014708333333335",
+   "at": "18.532375000000002",
    "gain": 0.6
+  },
+  {
+   "type": "boom",
+   "at": "0.02",
+   "dur": 0.8,
+   "gain": 0.7
+  },
+  {
+   "type": "whoosh",
+   "at": "0.65",
+   "gain": 0.7
   }
  ]
 }
