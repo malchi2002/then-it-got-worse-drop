@@ -3,7 +3,28 @@
  "voices": {
   "N": [
    "el",
-   "TX3LPaxmHKxFdv7VOQHJ",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
    {
     "speed": 1.1
    }
@@ -71,7 +92,7 @@
   ],
   [
    "N",
-   "Send this to the bro you would hold hands with.",
+   "Would you let go? Comment one or two.",
    {
     "cta": 1,
     "gap": 0.5,
@@ -79,31 +100,43 @@
    }
   ]
  ],
+ "cold": 0.8,
  "sfx": [
   {
    "type": "whoosh",
-   "at": "2.6562916666666667",
+   "at": "3.369125",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "6.324083333333333",
+   "at": "6.867624999999999",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "9.045625000000001",
+   "at": "9.28175",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "13.26475",
+   "at": "13.195916666666665",
    "gain": 0.6
   },
   {
    "type": "whoosh",
-   "at": "17.518041666666665",
+   "at": "17.744666666666664",
    "gain": 0.6
+  },
+  {
+   "type": "boom",
+   "at": "0.02",
+   "dur": 0.8,
+   "gain": 0.7
+  },
+  {
+   "type": "whoosh",
+   "at": "0.65",
+   "gain": 0.7
   }
  ]
 }
