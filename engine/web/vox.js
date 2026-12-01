@@ -162,6 +162,7 @@ export function voxOverlay(CFG, TL) {
     if (d.time) { ctx.font = "78px 'Archivo Black'"; const w = ctx.measureText(d.label).width; strokeText(' · ' + d.time, w, -6, "44px 'Archivo Black'", '#ffffff', '#000', 9); } ctx.restore();
   }
   function caption(t) {
+    if (CFG.cta && CFG.cta.opts && t >= CFG.cta.t) return;
     const l = LINES.find(x => t >= x.t && t < x.end + 0.15); if (!l || l.title) return; const w = l.words; let i = w.findIndex(x => t < x.e); if (i < 0) i = w.length - 1;
     const st = Math.floor(i / 3) * 3; const grp = w.slice(st, st + 3); ctx.textAlign = 'center'; ctx.lineJoin = 'round';
     const txt = grp.map(x => x.w).join(' '); const fs = fit(txt, W - 160, 70); ctx.font = `${fs}px 'Archivo Black'`; let x0 = W / 2 - ctx.measureText(txt).width / 2; ctx.textAlign = 'left';
@@ -181,7 +182,13 @@ export function voxOverlay(CFG, TL) {
     }
   }
   function cta(t) {
-    const c = CFG.cta; if (!c || t < c.t) return; const lt = t - c.t; const a = clamp(lt / 0.2);
+    const c = CFG.cta; if (!c || t < c.t) return;
+    if (c.opts) { const lt = t - c.t; const a = clamp(lt / 0.2); ctx.fillStyle = `rgba(0,0,0,${0.5 * a})`; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = a; ctx.textAlign = 'center';
+      const f1 = fit(c.l1, W - 140, 76); strokeText(c.l1, W / 2, 640, `${f1}px 'Archivo Black'`, '#ffffff', '#000', 12);
+      if (c.l2) { const f2 = fit(c.l2, W - 140, 76); strokeText(c.l2, W / 2, 640 + f1 * 1.15, `${f2}px 'Archivo Black'`, '#ffffff', '#000', 12); }
+      c.opts.forEach((o, i) => { const pop = clamp((lt - 0.25 - i * 0.25) / 0.15); if (pop <= 0) return; const y = 900 + i * 230; ctx.save(); ctx.translate(W / 2, y + 80); ctx.scale(0.8 + 0.2 * pop, 0.8 + 0.2 * pop);
+        rr(-430, -80, 860, 170, 34, i ? '#ff4fb3' : '#ffcf3a'); ctx.fillStyle = '#111'; const fo = fit(o, 640, 64); ctx.font = `${fo}px 'Archivo Black'`; ctx.textAlign = 'left'; ctx.fillText((i + 1) + '', -390, 25); ctx.textAlign = 'center'; ctx.fillText(o, 40, 25); ctx.restore(); });
+      ctx.globalAlpha = 1; strokeText('COMMENT 1 OR 2 👇'.replace(' 👇', ''), W / 2, 1640, "64px 'Archivo Black'", '#ffffff', '#000', 10); return; } const lt = t - c.t; const a = clamp(lt / 0.2);
     ctx.fillStyle = `rgba(0,0,0,${0.55 * a})`; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = a; ctx.textAlign = 'center';
     const f1 = fit(c.l1, W - 140, 70); strokeText(c.l1, W / 2, 820, `${f1}px 'Archivo Black'`, '#ffffff', '#000', 12);
     const f2 = fit(c.l2, W - 120, 84); ctx.save(); ctx.shadowColor = '#ff2fa0'; ctx.shadowBlur = 26; strokeText(c.l2, W / 2, 820 + f1 + 30, `${f2}px 'Archivo Black'`, '#ff4fb3', '#3a0020', 12); ctx.restore(); ctx.globalAlpha = 1;
@@ -246,8 +253,11 @@ export function story(TL, ST) {
   const at = (b, ref) => { if (typeof ref === 'number') return b.t0 + ref; const m = /^L(\d+)([+-][\d.]+)?$/.exec(ref || 'L0'); const l = b.lines[Math.min(+m[1], b.lines.length - 1)]; return l.t + (m[2] ? +m[2] : 0); };
   const props = {};
   const talkOf = (who, t) => LINES.some(l => l.who === who && t > l.t && t < l.end) ? Math.abs(Math.sin(t * 15)) * 0.5 : 0;
-  const shots = () => B.map(b => [String(b.i), b.t0, b.t1]);
+  const FL = TL.cold && ST.flash ? ST.flash : null;
+  if (FL) B[0].t0 = TL.cold;
+  const shots = () => (FL ? [['flash', 0, TL.cold]] : []).concat(B.map(b => [String(b.i), b.t0, b.t1]));
   function render(n, lt, d, t) {
+    if (n === 'flash') { const fb = B.find(x => x.i === (FL.beat ?? B[B.length - 1].i)) || B[B.length - 1]; const end = Math.min(fb.t1, TL.dur - 0.5); const tb = fb.t0 + (end - fb.t0) * (FL.pos ?? 0.6) + lt * 0.4; return render(String(fb.i), tb - fb.t0, end - fb.t0, tb); }
     const b = B.find(x => String(x.i) === n); const S = scene(b.scene); const sc = S.scene;
     for (const k in POOL) POOL[k].root.visible = false; for (const k in props) props[k].visible = false;
     const heads = [];
@@ -292,10 +302,11 @@ export function story(TL, ST) {
   const CFG = { q1: ST.q1, qHi: ST.qHi, c1: ST.q1, c2: ST.qHi,
     days: B.filter(b => b.day).map(b => ({ t: b.lines[0].t, label: b.day, time: b.time })),
     texts: B.flatMap(b => (b.texts || []).map(x => ({ ...x, t: at(b, x.at || 'L0+0.3'), end: Math.min(b.t1 - 0.05, x.end ? at(b, x.end) : 999) }))),
-    cta: { t: LINES.find(l => l.cta)?.t ?? 999, l1: ST.cta[0], l2: ST.cta[1] } };
+    cta: { t: LINES.find(l => l.cta)?.t ?? 999, l1: ST.cta[0], l2: ST.cta[1], opts: ST.choice } };
   const ov0 = voxOverlay(CFG, TL);
   const HB = B.filter(b => b.hearts).map(b => [b.t0, b.t1]);
   function heart(x, y, sz, a) { ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = '#ff4fb3'; ctx.strokeStyle = '#3a0020'; ctx.lineWidth = sz * 0.12; ctx.beginPath(); ctx.moveTo(x, y + sz * 0.3); ctx.bezierCurveTo(x, y, x - sz * 0.5, y, x - sz * 0.5, y + sz * 0.3); ctx.bezierCurveTo(x - sz * 0.5, y + sz * 0.6, x, y + sz * 0.8, x, y + sz); ctx.bezierCurveTo(x, y + sz * 0.8, x + sz * 0.5, y + sz * 0.6, x + sz * 0.5, y + sz * 0.3); ctx.bezierCurveTo(x + sz * 0.5, y, x, y, x, y + sz * 0.3); ctx.fill(); ctx.stroke(); ctx.restore(); }
-  const ov = (t, s, lt) => { const hb = HB.find(([a, b]) => t >= a && t < b); if (hb && !window.__cover) { for (let i = 0; i < 9; i++) { const ph = ((t - hb[0]) * 0.35 + i / 9) % 1; heart(120 + ((i * 397) % 840), 1700 - ph * 1300, 60 + (i % 3) * 25, Math.sin(ph * Math.PI) * 0.85); } } ov0(t, s, lt); };
+  const ov = (t, s, lt) => { if (FL && t < TL.cold && !window.__cover) { ctx.fillStyle = `rgba(255,255,255,${0.7 * clamp(1 - t / 0.12)})`; ctx.fillRect(0, 0, W, H); ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.fillRect(0, 0, W, H); ctx.textAlign = 'center'; const rows = FL.rows; rows.forEach((r, i) => { const pop = 1 + 0.2 * clamp(1 - t / 0.12); ctx.save(); ctx.translate(W / 2, 760 + i * 150); ctx.scale(pop, pop); let fs = 150; ctx.font = `${fs}px 'Archivo Black'`; while (ctx.measureText(r).width > W - 80 && fs > 40) { fs -= 4; ctx.font = `${fs}px 'Archivo Black'`; } strokeText(r, 0, 0, `${fs}px 'Archivo Black'`, i === rows.length - 1 ? '#ff4fb3' : '#ffffff', '#000', fs * 0.16); ctx.restore(); }); return; }
+    const hb = HB.find(([a, b]) => t >= a && t < b); if (hb && !window.__cover) { for (let i = 0; i < 9; i++) { const ph = ((t - hb[0]) * 0.35 + i / 9) % 1; heart(120 + ((i * 397) % 840), 1700 - ph * 1300, 60 + (i % 3) * 25, Math.sin(ph * Math.PI) * 0.85); } } ov0(t, s, lt); };
   ov.cover = ov0.cover; L.makeFrame(shots, render, ov);
 }
