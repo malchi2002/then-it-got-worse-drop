@@ -10,7 +10,21 @@
   ],
   "X": [
    "el",
-   "N2lVS1w4EtoT3dr4eOWO",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
    {
     "speed": 1.1
    }
@@ -106,32 +120,5 @@
     "beat": 5
    }
   ]
- ],
- "sfx": [
-  {
-   "type": "whoosh",
-   "at": "2.9690833333333333",
-   "gain": 0.6
-  },
-  {
-   "type": "whoosh",
-   "at": "7.880375",
-   "gain": 0.6
-  },
-  {
-   "type": "whoosh",
-   "at": "12.153416666666667",
-   "gain": 0.6
-  },
-  {
-   "type": "whoosh",
-   "at": "16.313",
-   "gain": 0.6
-  },
-  {
-   "type": "whoosh",
-   "at": "22.729666666666663",
-   "gain": 0.6
-  }
  ]
 }
