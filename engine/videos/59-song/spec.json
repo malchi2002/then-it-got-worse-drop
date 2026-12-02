@@ -3,14 +3,28 @@
  "voices": {
   "N": [
    "el",
-   "TX3LPaxmHKxFdv7VOQHJ",
+   "9F4C8ztpNUmXkdDDbz3J",
    {
     "speed": 1.1
    }
   ],
   "X": [
    "el",
-   "N2lVS1w4EtoT3dr4eOWO",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
    {
     "speed": 1.1
    }
@@ -85,37 +99,5 @@
     "beat": 5
    }
   ]
- ],
- "sfx": [
-  {
-   "type": "whoosh",
-   "at": "1.8280833333333335",
-   "gain": 0.6
-  },
-  {
-   "type": "whoosh",
-   "at": "6.489875",
-   "gain": 0.6
-  },
-  {
-   "type": "whoosh",
-   "at": "9.748625",
-   "gain": 0.6
-  },
-  {
-   "type": "whoosh",
-   "at": "12.361541666666668",
-   "gain": 0.6
-  },
-  {
-   "type": "pop",
-   "at": "13.561541666666667",
-   "gain": 1.5
-  },
-  {
-   "type": "whoosh",
-   "at": "15.165416666666667",
-   "gain": 0.6
-  }
  ]
 }
