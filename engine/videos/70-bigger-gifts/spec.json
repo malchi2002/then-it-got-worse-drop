@@ -1,0 +1,66 @@
+{
+ "id": "70-bigger-gifts",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if every gift your bro gave you was bigger than the last?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "December first. A candy cane.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "December twelve. A TV. A big one.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Christmas. A car. You got him socks.",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
