@@ -1,0 +1,66 @@
+{
+ "id": "71-mistletoe",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if you got stuck under the mistletoe with your bro?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Christmas party. You both look up. Mistletoe.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Everyone starts chanting.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "He shakes your hand. Very slowly. The crowd goes wild.",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
