@@ -1,0 +1,66 @@
+{
+ "id": "72-secret-santa-intense",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro took Secret Santa way too seriously?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. He drew your name. He is taking notes.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day ten. He is following you. With binoculars.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Christmas. A framed photo of you. Taken from a tree.",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
