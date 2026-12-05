@@ -303,6 +303,8 @@ const CASTS = {
   NPC4: { skin: '#8d5a3b', hoodie: '#c43a8a', hair: 'bun', hairC: '#1d1410', seed: 74 },
   NPC5: { skin: '#f0c29a', hoodie: '#7a8a9a', hair: 'short', hairC: '#6a4020', pants: '#2b2b30', seed: 75 },
   NPC6: { skin: '#c99063', hoodie: '#5f7ad8', hair: 'afro', hairC: '#1d1410', seed: 76 },
+  SANTA: { skin: '#c99063', hoodie: '#d8202a', pants: '#d8202a', hair: 'short', hairC: '#2a1b12', seed: 9 },
+  GRANDMA: { skin: '#f0c29a', hoodie: '#b07ad8', hair: 'bun', hairC: '#dcdcdc', pants: '#5a4a6a', seed: 81 },
   SUIT: { skin: '#c99063', hoodie: '#1c1c24', pants: '#1c1c24', hair: 'short', hairC: '#2a1b12', seed: 9 },
   YOUSUIT: { skin: '#8d5a3b', hoodie: '#1c1c24', pants: '#1c1c24', hair: 'afro', seed: 4 },
 };
@@ -364,6 +366,20 @@ function buildProp(name) {
   if (name === 'letterFloor') { const l = B(0.3, 0.01, 0.2, 0xfff4e0, 0, 0.005, 0); B(0.08, 0.012, 0.07, 0xff4fb3, 0, 0.006, 0); }
   if (name === 'toast') { for (const x of [-0.09, 0.09]) { B(0.16, 0.18, 0.04, 0xe8b46a, x, 0.12, 0); B(0.13, 0.15, 0.042, 0xf6d9a0, x, 0.11, 0.002); } CY(0.2, 0.19, 0.02, 0xffffff, 0, 0.01, 0); }
   if (name === 'key') { CY(0.06, 0.06, 0.02, 0xffc83a, 0, 0.18, 0, 0.3).rotation.x = Math.PI / 2; B(0.03, 0.16, 0.02, 0xffc83a, 0, 0.06, 0, 0.3); B(0.05, 0.02, 0.02, 0xffc83a, 0.03, 0.0, 0, 0.3); }
+  if (name === 'xtree') { CY(0.08, 0.1, 0.3, 0x6b4426, 0, 0.15, 0); for (const [r, y, h] of [[0.75, 0.75, 0.8], [0.58, 1.25, 0.7], [0.4, 1.7, 0.6]]) { const c = mesh(new THREE.ConeGeometry(r, h, 18), mat(0x2e8b4a)); c.position.y = y; c.castShadow = true; g.add(c); }
+    for (let i = 0; i < 16; i++) { const a = i * 2.4, y = 0.55 + (i % 8) * 0.17, r = 0.68 - (y - 0.5) * 0.42; SP(0.05, [0xff2f4a, 0xffcf3a, 0x4fa3ff, 0xffffff][i % 4], Math.cos(a) * r, y, Math.sin(a) * r, 1.2); }
+    const st = mesh(new THREE.OctahedronGeometry(0.12), new THREE.MeshStandardMaterial({ color: 0xffd400, emissive: 0xffd400, emissiveIntensity: 1.5 })); st.position.y = 2.08; g.add(st); }
+  if (name === 'gift' || name === 'gift2' || name === 'gift3' || name === 'giftBig') { const [c1, c2, sz] = { gift: [0xd8202a, 0xffcf3a, 0.32], gift2: [0x2e64d8, 0xffffff, 0.26], gift3: [0x2e9e4a, 0xff4fb3, 0.36], giftBig: [0xff4fb3, 0xffcf3a, 0.9] }[name]; B(sz, sz * 0.8, sz, c1, 0, sz * 0.4, 0); B(sz * 0.18, sz * 0.82, sz * 1.02, c2, 0, sz * 0.4, 0); B(sz * 1.02, sz * 0.82, sz * 0.18, c2, 0, sz * 0.4, 0); SP(sz * 0.12, c2, -sz * 0.08, sz * 0.86, 0); SP(sz * 0.12, c2, sz * 0.08, sz * 0.86, 0); }
+  if (name === 'candycane') { for (let i = 0; i < 6; i++) B(0.05, 0.07, 0.05, i % 2 ? 0xffffff : 0xd8202a, 0, 0.035 + i * 0.07, 0); const t = mesh(new THREE.TorusGeometry(0.07, 0.025, 8, 16, Math.PI), mat(0xd8202a)); t.position.set(0.07, 0.42, 0); g.add(t); }
+  if (name === 'mistletoe') { B(0.01, 0.5, 0.01, 0x2a6a2a, 0, 0.25, 0); for (const [x, z] of [[-0.08, 0], [0.08, 0.02], [0, -0.06]]) { const l = mesh(new THREE.SphereGeometry(0.09, 10, 8), mat(0x3aa860)); l.scale.set(1, 0.4, 0.6); l.position.set(x, 0, z); g.add(l); } SP(0.035, 0xff2f4a, 0, -0.03, 0.05, 0.6); SP(0.035, 0xff2f4a, 0.04, -0.04, 0.02, 0.6); }
+  if (name === 'stocking') { B(0.16, 0.34, 0.06, 0xd8202a, 0, 0.17, 0); B(0.22, 0.1, 0.06, 0xd8202a, 0.04, 0.0, 0); B(0.18, 0.08, 0.07, 0xffffff, 0, 0.35, 0); }
+  if (name === 'snowman') { SP(0.4, 0xffffff, 0, 0.38, 0); SP(0.3, 0xffffff, 0, 0.95, 0); SP(0.21, 0xffffff, 0, 1.38, 0); const n = mesh(new THREE.ConeGeometry(0.04, 0.2, 10), mat(0xff7a1a)); n.rotation.x = Math.PI / 2; n.position.set(0, 1.38, 0.28); g.add(n); SP(0.03, 0x111111, -0.07, 1.45, 0.18); SP(0.03, 0x111111, 0.07, 1.45, 0.18); }
+  if (name === 'socks') { for (const x of [-0.08, 0.08]) { B(0.1, 0.28, 0.08, 0x2e9e4a, x, 0.14, 0); B(0.1, 0.06, 0.16, 0xd8202a, x, 0.03, 0.04); } }
+  if (name === 'binoculars') { for (const x of [-0.05, 0.05]) CY(0.035, 0.035, 0.14, 0x222222, x, 0, 0).rotation.x = Math.PI / 2; }
+  if (name === 'carKey') { B(0.08, 0.12, 0.03, 0x222222, 0, 0.06, 0); B(0.02, 0.1, 0.01, 0xcccccc, 0, 0.17, 0); }
+  if (name === 'car') { B(1.6, 0.4, 0.8, 0xd8202a, 0, 0.35, 0); B(0.9, 0.35, 0.75, 0xd8202a, -0.1, 0.72, 0); B(0.85, 0.28, 0.77, 0x9fd3ff, -0.1, 0.72, 0); for (const [x, z] of [[-0.55, 0.38], [0.55, 0.38], [-0.55, -0.38], [0.55, -0.38]]) CY(0.17, 0.17, 0.1, 0x111111, x, 0.17, z).rotation.x = Math.PI / 2; const bw = mesh(new THREE.TorusGeometry(0.18, 0.05, 8, 20), mat(0xff4fb3)); bw.position.set(-0.1, 0.98, 0); g.add(bw); }
+  if (name === 'photoFrame') { B(0.7, 0.55, 0.04, 0xc99a2e, 0, 0, 0); PL(0.6, 0.45, (c2) => { c2.fillStyle = '#9fd3ff'; c2.fillRect(0, 0, 256, 192); c2.fillStyle = '#3aa860'; c2.fillRect(0, 140, 256, 52); c2.fillStyle = '#5a3a22'; c2.fillRect(150, 60, 18, 90); c2.fillStyle = '#2e8b4a'; c2.beginPath(); c2.arc(159, 60, 45, 0, 7); c2.fill(); c2.fillStyle = '#d8342c'; c2.fillRect(60, 80, 34, 50); c2.fillStyle = '#8d5a3b'; c2.fillRect(63, 55, 28, 26); c2.fillStyle = '#fff'; c2.font = "18px 'Archivo Black'"; c2.fillText('📸', 170, 40); }, 0, 0, 0.022); }
+  if (name === 'salad') { CY(0.2, 0.13, 0.12, 0xffffff, 0, 0.06, 0); for (let i = 0; i < 9; i++) SP(0.06, [0x3aa860, 0x6fd06a, 0xd8342c][i % 3], Math.cos(i * 2.3) * 0.1, 0.13 + (i % 2) * 0.03, Math.sin(i * 2.3) * 0.1); }
   if (name === 'textbook') { B(0.32, 0.06, 0.42, 0x2f64d8, 0, 0.03, 0); B(0.3, 0.05, 0.4, 0xffffff, 0.01, 0.03, 0); }
   return g;
 }
@@ -376,6 +392,21 @@ function scene(name) {
   else if (name === 'street') S = voxStreet({ seed: 5 }); else if (name === 'streetNight') { S = voxStreet({ seed: 7, sky: 0x1a2340 }); }
   else if (name === 'kitchen') { S = voxRoom({ night: false, wall: 0xe7d6a8, couch: 0x6b4426 }); S.couch.visible = false; S.table.visible = false; const t = buildProp('desk'); t.scale.set(1.2, 1, 1.3); t.position.set(0, 0, -0.4); S.scene.add(t); }
   else if (name === 'office' || name === 'class') { S = voxRoom({ night: false, wall: name === 'class' ? 0xe8e0c8 : 0xc9d3dc, couch: 0x555555 }); S.couch.visible = false; S.table.visible = false; if (name === 'class') { const b = buildProp('board'); b.position.set(0, 1.7, -2.45); S.scene.add(b); } }
+  else if (name === 'xmas') {
+    S = voxRoom({ night: false, wall: 0xe8d8c0, couch: 0x8a2a2a }); const sc = S.scene; const add = (p, x, y, z, ry = 0, s2 = 1) => { const o = buildProp(p); o.position.set(x, y, z); o.rotation.y = ry; o.scale.setScalar(s2); sc.add(o); return o; };
+    add('xtree', -2.0, 0, -1.6, 0, 1.1); add('gift', -1.6, 0, -1.0); add('gift2', -2.3, 0, -0.9); add('gift3', -1.9, 0, -0.6, 0.4); add('stocking', 1.4, 1.5, -2.38); add('stocking', 1.8, 1.5, -2.38);
+    for (let i = 0; i < 18; i++) { const l = mesh(new THREE.SphereGeometry(0.04, 8, 6), new THREE.MeshStandardMaterial({ color: [0xff2f4a, 0xffcf3a, 0x4fa3ff, 0x3aa860][i % 4], emissive: [0xff2f4a, 0xffcf3a, 0x4fa3ff, 0x3aa860][i % 4], emissiveIntensity: 2 })); l.position.set(-2.8 + i * 0.33, 2.7 + Math.sin(i * 0.9) * 0.08, -2.42); sc.add(l); }
+    sc.traverse(m => { if (m.isMesh && !m.material.transparent) { m.castShadow = true; m.receiveShadow = true; } });
+  }
+  else if (name === 'snow' || name === 'snowNight') {
+    S = voxStreet({ seed: 7, sky: name === 'snow' ? 0xcfe3f5 : 0x1a2440 }); const sc = S.scene;
+    sc.traverse(o => { if (o.isMesh && o.material && o.material.color && o.position.y < 0.05 && o.geometry.type.includes('Plane') === false) { const c = o.material.color; if (c.g > c.r && c.g > c.b) { o.material = o.material.clone(); o.material.color.set(0xf4f8ff); } } });
+    const gr = mesh(new THREE.PlaneGeometry(40, 40), mat(0xf4f8ff)); gr.rotation.x = -Math.PI / 2; gr.position.y = -0.09; gr.receiveShadow = true; sc.add(gr);
+    const o = buildProp('snowman'); o.position.set(1.8, 0, -1.8); sc.add(o);
+    const N = 500, pos = new Float32Array(N * 3); for (let i = 0; i < N; i++) { pos[i * 3] = (Math.random() - 0.5) * 12; pos[i * 3 + 1] = Math.random() * 6; pos[i * 3 + 2] = (Math.random() - 0.5) * 10; }
+    const gm = new THREE.BufferGeometry(); gm.setAttribute('position', new THREE.BufferAttribute(pos, 3)); const pts = new THREE.Points(gm, new THREE.PointsMaterial({ color: 0xffffff, size: 0.06 })); sc.add(pts); S.snowPts = pts; S.snowBase = pos.slice();
+    if (name === 'snowNight') { if (S.hemi) S.hemi.intensity *= 0.5; if (S.key) S.key.intensity *= 0.5; }
+  }
   else if (['mall', 'hallway', 'restaurant', 'court', 'stage', 'party', 'livingDay'].includes(name)) {
     const cfg = { mall: { night: false, wall: 0xf4efe6 }, hallway: { night: false, wall: 0xe8e0c8 }, restaurant: { night: true, wall: 0x5a2a2a }, court: { night: false, wall: 0x9aa4b0 }, stage: { night: true, wall: 0x1a1020 }, party: { night: false, wall: 0xffd6e8 }, livingDay: { night: false, wall: 0xd9cbb0 } }[name];
     S = voxRoom({ ...cfg, couch: 0x2d3f8f }); const sc = S.scene; if (name !== 'livingDay') { S.couch.visible = false; S.table.visible = false; }
@@ -464,9 +495,15 @@ function applyPose(g, p, t, c = {}) {
 const HAT = {};
 function wear(g, kind) {
   g.wear = g.wear || {}; for (const k in g.wear) g.wear[k].visible = false; if (!kind) return;
+  if (kind.includes('+')) { kind.split('+').forEach(k => { wear1(g, k); }); return; }
+  wear1(g, kind);
+}
+function wear1(g, kind) {
   if (!g.wear[kind]) { const w = new THREE.Group(); const B = (a, b, c2, col, x, y, z, em) => { const m = box(a, b, c2, em ? new THREE.MeshStandardMaterial({ color: col, emissive: col, emissiveIntensity: em }) : mat(col)); m.position.set(x, y, z); m.castShadow = true; w.add(m); return m; };
     if (kind === 'crown') { B(0.46, 0.12, 0.46, 0xffc83a, 0, 0.56, 0, 0.25); for (const [x, z] of [[-0.18, 0.18], [0.18, 0.18], [0, 0.2], [-0.18, -0.18], [0.18, -0.18]]) B(0.08, 0.14, 0.08, 0xffc83a, x, 0.68, z, 0.25); B(0.07, 0.07, 0.03, 0xff3a6a, 0, 0.57, 0.24, 0.6); }
     if (kind === 'party') { const cone = mesh(new THREE.ConeGeometry(0.15, 0.34, 16), mat(0xff4fb3)); cone.position.set(0.06, 0.78, 0); cone.rotation.z = -0.2; cone.castShadow = true; w.add(cone); const ball = mesh(new THREE.SphereGeometry(0.05, 10, 8), mat(0xffe14a)); ball.position.set(0.1, 0.96, 0); w.add(ball); }
+    if (kind === 'santa' || kind === 'elf') { const col = kind === 'santa' ? 0xd8202a : 0x2e9e4a; const cone = mesh(new THREE.ConeGeometry(0.26, 0.42, 20), mat(col)); cone.position.set(0, 0.76, -0.02); cone.rotation.z = kind === 'elf' ? 0.25 : -0.35; cone.castShadow = true; w.add(cone); const brim = mesh(new THREE.TorusGeometry(0.25, 0.06, 10, 24), mat(0xffffff)); brim.rotation.x = Math.PI / 2; brim.position.set(0, 0.57, -0.02); w.add(brim); const pom = mesh(new THREE.SphereGeometry(0.07, 12, 10), mat(kind === 'santa' ? 0xffffff : 0xffcf3a)); pom.position.set(kind === 'elf' ? -0.1 : 0.12, 0.95, -0.02); w.add(pom); }
+    if (kind === 'beard') { const bd = box(0.44, 0.13, 0.08, mat(0xffffff), 0, 0.45); bd.position.set(0, 0.1, 0.26); w.add(bd); const bd2 = box(0.28, 0.1, 0.07, mat(0xffffff), 0, 0.45); bd2.position.set(0, 0.0, 0.25); w.add(bd2); }
     if (kind === 'tie') { B(0.2, 0.22, 0.03, 0xffffff, 0, -0.16, 0.16); B(0.07, 0.3, 0.04, 0xd8342c, 0, -0.24, 0.17); }
     g.head.add(w); g.wear[kind] = w; }
   g.wear[kind].visible = true;
@@ -497,6 +534,7 @@ export function story(TL, ST) {
     if (n === 'flash') { const fb = B.find(x => x.i === (FL.beat ?? B[B.length - 1].i)) || B[B.length - 1]; const end = Math.min(fb.t1, TL.dur - 0.5); const tb = fb.t0 + (end - fb.t0) * (FL.pos ?? 0.6) + lt * 0.4; const s = SH.find(x => x.b === fb && tb >= x.t0 && tb < x.t1) || SH.find(x => x.b === fb); return render(s.key, tb - s.t0, s.t1 - s.t0, tb); }
     const sh = n === 'cover' ? COV : SH.find(x => x.key === n); const b = sh.b; const S = scene(sh.scene); const sc = S.scene; const ix = SH.indexOf(sh); const prevSh = ix > 0 && SH[ix - 1].scene === sh.scene ? SH[ix - 1] : null;
     for (const k in POOL) POOL[k].root.visible = false; for (const k in props) props[k].visible = false;
+    if (S.snowPts) { const p = S.snowPts.geometry.attributes.position, b0 = S.snowBase; for (let i = 0; i < p.count; i++) { p.array[i * 3 + 1] = ((b0[i * 3 + 1] - t * 0.6) % 6 + 6) % 6; p.array[i * 3] = b0[i * 3] + Math.sin(t + i) * 0.1; } p.needsUpdate = true; }
     const heads = [];
     (sh.cast || []).forEach((c, idx) => {
       const g = guy(c.c + (c.outfit ? '@' + c.outfit : ''), c.slot ?? idx); if (g.root.parent !== sc) sc.add(g.root); g.root.visible = true; g.phone.visible = false;
@@ -557,7 +595,7 @@ export function story(TL, ST) {
   const CFG = { q1: ST.q1, qHi: ST.qHi, c1: ST.q1, c2: ST.qHi,
     days: B.filter(b => b.day).map(b => ({ t: b.lines[0].t, label: b.day, time: b.time })),
     texts: B.flatMap(b => (b.texts || []).map(x => ({ ...x, t: at(b, x.at || 'L0+0.3'), end: Math.min(b.t1 - 0.05, x.end ? at(b, x.end) : 999) }))),
-    cta: { t: LINES.find(l => l.cta)?.t ?? 999, l1: ST.cta[0], l2: ST.cta[1], opts: ST.choice } };
+    cta: { t: LINES.find(l => l.cta)?.t ?? 999, l1: (ST.cta || [])[0], l2: (ST.cta || [])[1], opts: ST.choice } };
   const ov0 = voxOverlay(CFG, TL);
   const HB = B.filter(b => b.hearts).map(b => [b.t0, b.t1]);
   function heart(x, y, sz, a) { ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = '#ff4fb3'; ctx.strokeStyle = '#3a0020'; ctx.lineWidth = sz * 0.12; ctx.beginPath(); ctx.moveTo(x, y + sz * 0.3); ctx.bezierCurveTo(x, y, x - sz * 0.5, y, x - sz * 0.5, y + sz * 0.3); ctx.bezierCurveTo(x - sz * 0.5, y + sz * 0.6, x, y + sz * 0.8, x, y + sz); ctx.bezierCurveTo(x, y + sz * 0.8, x + sz * 0.5, y + sz * 0.6, x + sz * 0.5, y + sz * 0.3); ctx.bezierCurveTo(x + sz * 0.5, y, x, y, x, y + sz * 0.3); ctx.fill(); ctx.stroke(); ctx.restore(); }
