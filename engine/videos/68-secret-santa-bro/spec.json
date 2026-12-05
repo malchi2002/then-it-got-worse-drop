@@ -1,0 +1,66 @@
+{
+ "id": "68-secret-santa-bro",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro was secretly Santa?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "December first. He asks what you want. Very specifically.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "December twelve. You find a red suit in his closet.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Christmas morning. Your gift says: from Santa. In his handwriting.",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
