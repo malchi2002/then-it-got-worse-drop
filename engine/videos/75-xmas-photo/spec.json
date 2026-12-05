@@ -1,0 +1,66 @@
+{
+ "id": "75-xmas-photo",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro ruined every Christmas photo?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Year one. He blinks.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Year five. He is dressed as the tree.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Year ten. Mom frames that one.",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
