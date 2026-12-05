@@ -1,0 +1,66 @@
+{
+ "id": "74-bro-elf",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro turned into an elf?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "December first. He wakes up two feet tall.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "December tenth. He has wrapped every gift in the house. Twice.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Christmas Eve. Santa is at the door. He wants his elf back.",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
