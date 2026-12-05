@@ -1,0 +1,73 @@
+{
+ "id": "66-grandma-voice",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your grandma discovered voice messages?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. Grandma sends a voice message. Four minutes long.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day three. Twelve voice messages. All of them are her TV.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day thirty. You send one back.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "F",
+   "Who is this?",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
