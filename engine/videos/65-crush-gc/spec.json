@@ -1,0 +1,66 @@
+{
+ "id": "65-crush-gc",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your crush got added to the group chat?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. Your crush joins the chat. Everyone goes silent.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day two. Your bro scrolls up three years. And reads it out loud.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day thirty. She leaves the chat. Then she texts you: hi.",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
