@@ -1,0 +1,66 @@
+{
+ "id": "67-brother-phone",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your little brother got your phone for one day?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Nine a.m. He texts your crush: hi babe.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Noon. Your wallpaper is now his face.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Six p.m. He's in your group chat. The boys like him more.",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
