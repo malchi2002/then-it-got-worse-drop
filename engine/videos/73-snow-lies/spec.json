@@ -1,0 +1,66 @@
+{
+ "id": "73-snow-lies",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if it snowed every time you lied?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. I did my homework. It starts snowing.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day five. I'm almost there. A blizzard.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Christmas. I love the sweater, Grandma. School is canceled for a week.",
+   {
+    "beat": 3
+   }
+  ]
+ ],
+ "cold": 0.8
+}
