@@ -399,6 +399,13 @@ function scene(name) {
     for (let i = 0; i < 18; i++) { const l = mesh(new THREE.SphereGeometry(0.04, 8, 6), new THREE.MeshStandardMaterial({ color: [0xff2f4a, 0xffcf3a, 0x4fa3ff, 0x3aa860][i % 4], emissive: [0xff2f4a, 0xffcf3a, 0x4fa3ff, 0x3aa860][i % 4], emissiveIntensity: 2 })); l.position.set(-2.8 + i * 0.33, 2.7 + Math.sin(i * 0.9) * 0.08, -2.42); sc.add(l); }
     sc.traverse(m => { if (m.isMesh && !m.material.transparent) { m.castShadow = true; m.receiveShadow = true; } });
   }
+  else if (name === 'beach') {
+    S = voxStreet({ seed: 5, sky: 0x8fd3ff }); const sc = S.scene; sc.children.filter(o => o.isMesh && ((o.position.x === 5 && o.position.y === 0) || (o.position.x === 0 && o.position.y === 0 && o.position.z === 0) || o.position.x === -9)).forEach(o => o.visible = false);
+    const sand = mesh(new THREE.PlaneGeometry(40, 40), mat(0xf2d8a0)); sand.rotation.x = -Math.PI / 2; sand.position.y = 0.012; sand.receiveShadow = true; sc.add(sand);
+    sc.traverse(o => { if (o.isMesh && o.material && o.material.color && o !== sand) { const c = o.material.color; if (c.g > c.r * 1.15 && c.g > c.b && o.position.y < 1.5) o.visible = false; } });
+    const sea = mesh(new THREE.PlaneGeometry(60, 20), new THREE.MeshStandardMaterial({ color: 0x2f9fd8, emissive: 0x1a6fa8, emissiveIntensity: 0.3 })); sea.rotation.x = -Math.PI / 2; sea.position.set(0, 0.0, -14); sc.add(sea);
+    const pole = mesh(new THREE.CylinderGeometry(0.03, 0.03, 2.2, 8), mat(0xffffff)); pole.position.set(-1.3, 1.1, -0.8); sc.add(pole); const um = mesh(new THREE.ConeGeometry(1.0, 0.45, 12), mat(0xff4f6a)); um.position.set(-1.3, 2.25, -0.8); um.castShadow = true; sc.add(um);
+  }
   else if (name === 'snow' || name === 'snowNight') {
     S = voxStreet({ seed: 7, sky: name === 'snow' ? 0xcfe3f5 : 0x1a2440 }); const sc = S.scene;
     sc.traverse(o => { if (o.isMesh && o.material && o.material.color && o.position.y < 0.05 && o.geometry.type.includes('Plane') === false) { const c = o.material.color; if (c.g > c.r && c.g > c.b) { o.material = o.material.clone(); o.material.color.set(0xf4f8ff); } } });
