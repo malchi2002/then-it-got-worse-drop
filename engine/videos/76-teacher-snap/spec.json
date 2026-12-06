@@ -1,0 +1,65 @@
+{
+ "id": "76-teacher-snap",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your teacher added you on Snapchat?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. Mister Hall added you on Snapchat. You accept. Out of fear.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day four. You're sick today. At the beach. He views it instantly.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day thirty. He has a two hundred day streak. With your mom.",
+   {
+    "beat": 3
+   }
+  ]
+ ]
+}
