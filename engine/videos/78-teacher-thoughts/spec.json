@@ -1,0 +1,72 @@
+{
+ "id": "78-teacher-thoughts",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your teacher could hear your thoughts?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. You think: this class is so boring.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "X",
+   "Noted.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day seven. You think about lunch. He lets everyone go early.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day thirty. You think: he's the best teacher ever. He writes it on the board.",
+   {
+    "beat": 3
+   }
+  ]
+ ]
+}
