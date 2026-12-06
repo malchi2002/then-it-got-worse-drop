@@ -615,7 +615,14 @@ export function story(TL, ST) {
     const sub = C.sub || 'WAIT FOR DAY 30'; ctx.font = "62px 'Archivo Black'"; const tw = ctx.measureText(sub).width + 80, px = W / 2 - tw / 2, py = C.subY || 1540;
     ctx.save(); ctx.translate(W / 2, py + 50); ctx.rotate(0.02); ctx.translate(-W / 2, -py - 50); ctx.fillStyle = '#000'; ctx.beginPath(); ctx.roundRect(px - 8, py - 8, tw + 16, 116, 34); ctx.fill(); ctx.fillStyle = C.subBg || '#ff4fb3'; ctx.beginPath(); ctx.roundRect(px, py, tw, 100, 28); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(sub, W / 2, py + 54); ctx.textBaseline = 'alphabetic'; ctx.restore();
   }
+  function drawShare(t) {
+    const st = TL.dur - 1.9; if (!ST.share || t < st) return; const q = Math.min(1, (t - st) / 0.25), bob = Math.sin((t - st) * 9) * 6 * (1 - Math.min(1, (t - st) / 1.2));
+    ctx.save(); ctx.font = "60px 'Archivo Black'"; const tw = ctx.measureText(ST.share).width + 90, x = W / 2 - tw / 2, y = 1470 + bob;
+    ctx.globalAlpha = q; ctx.translate(W / 2, y + 55); ctx.scale(0.8 + 0.2 * q, 0.8 + 0.2 * q); ctx.translate(-W / 2, -y - 55);
+    ctx.fillStyle = '#000'; ctx.beginPath(); ctx.roundRect(x - 8, y - 8, tw + 16, 126, 36); ctx.fill(); ctx.fillStyle = '#ff4fb3'; ctx.beginPath(); ctx.roundRect(x, y, tw, 110, 30); ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(ST.share, W / 2, y + 58); ctx.restore(); ctx.textBaseline = 'alphabetic';
+  }
   const ov = (t, s, lt) => { if (window.__cover && ST.cover) { drawCover(); return; } if (FL && t < TL.cold && !window.__cover) { ctx.fillStyle = `rgba(255,255,255,${0.7 * clamp(1 - t / 0.12)})`; ctx.fillRect(0, 0, W, H); ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.fillRect(0, 0, W, H); ctx.textAlign = 'center'; const rows = FL.rows; rows.forEach((r, i) => { const pop = 1 + 0.2 * clamp(1 - t / 0.12); ctx.save(); ctx.translate(W / 2, 760 + i * 150); ctx.scale(pop, pop); let fs = 150; ctx.font = `${fs}px 'Archivo Black'`; while (ctx.measureText(r).width > W - 80 && fs > 40) { fs -= 4; ctx.font = `${fs}px 'Archivo Black'`; } strokeText(r, 0, 0, `${fs}px 'Archivo Black'`, i === rows.length - 1 ? '#ff4fb3' : '#ffffff', '#000', fs * 0.16); ctx.restore(); }); return; }
-    const hb = HB.find(([a, b]) => t >= a && t < b); if (hb && !window.__cover) { for (let i = 0; i < 9; i++) { const ph = ((t - hb[0]) * 0.35 + i / 9) % 1; heart(120 + ((i * 397) % 840), 1700 - ph * 1300, 60 + (i % 3) * 25, Math.sin(ph * Math.PI) * 0.85); } } ov0(t, s, lt); };
+    const hb = HB.find(([a, b]) => t >= a && t < b); if (hb && !window.__cover) { for (let i = 0; i < 9; i++) { const ph = ((t - hb[0]) * 0.35 + i / 9) % 1; heart(120 + ((i * 397) % 840), 1700 - ph * 1300, 60 + (i % 3) * 25, Math.sin(ph * Math.PI) * 0.85); } } ov0(t, s, lt); if (!window.__cover) drawShare(t); };
   ov.cover = ov0.cover; L.makeFrame(shots, render, ov);
 }
