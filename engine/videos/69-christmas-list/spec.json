@@ -49,16 +49,17 @@
   ],
   [
    "N",
-   "December tenth. You add a PS5. She adds: chores.",
+   "December tenth. You write: a girlfriend. Mom sends your list to the family group chat.",
    {
     "beat": 2
    }
   ],
   [
    "N",
-   "Christmas. You open socks. With AirPods inside.",
+   "Christmas morning. One gift. Inside: Mom's Christmas list. For you. It's four pages.",
    {
-    "beat": 3
+    "beat": 3,
+    "gap": 1.9
    }
   ]
  ]
