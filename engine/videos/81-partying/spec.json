@@ -1,0 +1,65 @@
+{
+ "id": "81-partying",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if everybody went partying except your bro?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Friday night. Everybody in town goes out partying. Except your bro.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Saturday. He throws his own party. One guest. You.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day thirty. The whole town is at his party. He didn't invite you.",
+   {
+    "beat": 3
+   }
+  ]
+ ]
+}
