@@ -1,0 +1,65 @@
+{
+ "id": "79-six-seven",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your teacher banned six seven?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. Mister Hall says: turn to page sixty-seven. The whole class loses it.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day five. He bans the number. Now everyone just does the hands. In silence.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day thirty. The principal gets on the intercom. Six. Seven. Mister Hall quits.",
+   {
+    "beat": 3
+   }
+  ]
+ ]
+}
