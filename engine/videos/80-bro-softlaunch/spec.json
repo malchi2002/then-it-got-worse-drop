@@ -1,0 +1,72 @@
+{
+ "id": "80-bro-softlaunch",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your bro soft launched you?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. He posts a picture of your hand. Caption: him.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day three. Four hundred comments. Who is that.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day seven. Hard launch. It's a picture of you sleeping.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day thirty. Your mom commented: finally.",
+   {
+    "beat": 4
+   }
+  ]
+ ]
+}

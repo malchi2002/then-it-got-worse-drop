@@ -481,6 +481,7 @@ function applyPose(g, p, t, c = {}) {
     case 'kneel': g.legR.hp.rotation.x = -1.5; g.legR.kn.rotation.x = 1.5; g.legL.hp.rotation.x = 0.1; g.legL.kn.rotation.x = 1.4; g.hips.position.y = 0.45; R.sh.rotation.x = -1.3; A.sh.rotation.x = -1.1; g.head.rotation.x = -0.15; break;
     case 'guitar': R.sh.rotation.x = -0.6; R.el.rotation.x = -0.8 + Math.sin(t * 14) * 0.15; A.sh.rotation.x = -1.0; A.sh.rotation.z = -0.4; g.head.rotation.z = Math.sin(t * 2) * 0.1; break;
     case 'shake': g.root.position.x += Math.sin(t * 40) * 0.02; break;
+    case 'sixseven': { const k = Math.sin(t * 9); A.sh.rotation.z = 0.55; R.sh.rotation.z = -0.55; A.el.rotation.x = -1.3 + 0.4 * k; R.el.rotation.x = -1.3 - 0.4 * k; g.head.rotation.z = 0.08 * k; break; }
     case 'wave': R.sh.rotation.z = -2.5 + Math.sin(t * 11) * 0.3; R.el.rotation.x = -0.2; break;
     case 'wave2': R.sh.rotation.z = -2.5 + Math.sin(t * 11) * 0.3; A.sh.rotation.z = 2.5 - Math.sin(t * 11) * 0.3; break;
     case 'clap': case 'sitclap': { const q = Math.abs(Math.sin(t * 9)); A.sh.rotation.x = -1.2; R.sh.rotation.x = -1.2; A.sh.rotation.y = -0.45 + q * 0.35; R.sh.rotation.y = 0.45 - q * 0.35; A.el.rotation.x = -0.5; R.el.rotation.x = -0.5; break; }
