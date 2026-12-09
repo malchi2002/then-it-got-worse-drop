@@ -1,0 +1,96 @@
+{
+ "id": "83-class-gc",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your teacher made a group chat for the whole class?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. Mister Hall added you to: Class seven B. Thirty two members.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day three. Six A M. Good morning, scholars.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day nine. Your bro mutes the chat. Mister Hall: I saw that.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day fifteen. Homework drops at eleven fifty nine. Due at midnight.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty. Mister Hall leaves the chat.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "Pop quiz. Tomorrow.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Send this to your class group chat.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "82-teacher-grades-gc",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your teacher graded your group chat?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. You ask: is the homework due today? He replies: C minus. Use punctuation.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day five. Your best meme gets: see me after class.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day twelve. The group chat has a rubric now.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day twenty. Everyone texts in full sentences. Even your bro.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty. Report cards. The group chat failed.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "You got an A. You never sent a single message.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Send this to your group chat. If you dare.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ]
+}

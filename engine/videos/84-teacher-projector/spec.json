@@ -1,0 +1,96 @@
+{
+ "id": "84-teacher-projector",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "What if your teacher's phone got stuck on the projector?",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Day one. His mom texts: did you eat, sweetie?",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Day four. He searches: how to be cool for teens.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day nine. He texts the principal: they don't respect me.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Day fifteen. The teachers' group chat. They rate your essays. In emojis.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Day thirty. He texts: best class ever.",
+   {
+    "beat": 5
+   }
+  ],
+  [
+   "N",
+   "Then: just kidding. Pop quiz.",
+   {
+    "beat": 5,
+    "gap": 0.3
+   }
+  ],
+  [
+   "N",
+   "Send this to your class.",
+   {
+    "cta": 1,
+    "gap": 0.5,
+    "beat": 5
+   }
+  ]
+ ]
+}
