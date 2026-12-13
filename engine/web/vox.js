@@ -514,8 +514,9 @@ function wear1(g, kind) {
     if (kind === 'party') { const cone = mesh(new THREE.ConeGeometry(0.15, 0.34, 16), mat(0xff4fb3)); cone.position.set(0.06, 0.78, 0); cone.rotation.z = -0.2; cone.castShadow = true; w.add(cone); const ball = mesh(new THREE.SphereGeometry(0.05, 10, 8), mat(0xffe14a)); ball.position.set(0.1, 0.96, 0); w.add(ball); }
     if (kind === 'santa' || kind === 'elf') { const col = kind === 'santa' ? 0xd8202a : 0x2e9e4a; const cone = mesh(new THREE.ConeGeometry(0.26, 0.42, 20), mat(col)); cone.position.set(0, 0.76, -0.02); cone.rotation.z = kind === 'elf' ? 0.25 : -0.35; cone.castShadow = true; w.add(cone); const brim = mesh(new THREE.TorusGeometry(0.25, 0.06, 10, 24), mat(0xffffff)); brim.rotation.x = Math.PI / 2; brim.position.set(0, 0.57, -0.02); w.add(brim); const pom = mesh(new THREE.SphereGeometry(0.07, 12, 10), mat(kind === 'santa' ? 0xffffff : 0xffcf3a)); pom.position.set(kind === 'elf' ? -0.1 : 0.12, 0.95, -0.02); w.add(pom); }
     if (kind === 'beard') { const bd = box(0.44, 0.13, 0.08, mat(0xffffff), 0, 0.45); bd.position.set(0, 0.1, 0.26); w.add(bd); const bd2 = box(0.28, 0.1, 0.07, mat(0xffffff), 0, 0.45); bd2.position.set(0, 0.0, 0.25); w.add(bd2); }
+    if (kind === 'belly' || kind === 'bellyXL') { const k = kind === 'bellyXL' ? 1.35 : 1; const bm = mesh(new THREE.SphereGeometry(0.25, 28, 20), g.body.material); bm.scale.set(1.0 * k, 0.92 * k, 0.75 * k); bm.position.set(0, 0.2, 0.1 + 0.07 * k); bm.castShadow = true; w.add(bm); w.userData.torso = 1; }
     if (kind === 'tie') { B(0.2, 0.22, 0.03, 0xffffff, 0, -0.16, 0.16); B(0.07, 0.3, 0.04, 0xd8342c, 0, -0.24, 0.17); }
-    g.head.add(w); g.wear[kind] = w; }
+    (w.userData.torso ? g.torso : g.head).add(w); g.wear[kind] = w; }
   g.wear[kind].visible = true;
 }
 function wordAt(b, key) { const [w0, occ] = key.split('#'); let n = +(occ || 1); for (const l of b.lines) for (const w of (l.words || [])) { if (w.w.toLowerCase().replace(/[^a-z0-9']/g, '').startsWith(w0)) { if (--n === 0) return w.t; } } return null; }

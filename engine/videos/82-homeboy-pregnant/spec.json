@@ -1,0 +1,86 @@
+{
+ "id": "82-homeboy-pregnant",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "You got your homeboy pregnant",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "That night was crazy. The music was loud. He said your cologne smelled expensive. One thing led to another.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Next morning. He calls you.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "X",
+   "Bro. I think I'm pregnant.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day one. You put your hand on his belly. It kicks. Hard. You both scream.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Month four. He wants pickles dipped in ice cream. At three AM. You drive to four different stores.",
+   {
+    "beat": 4
+   }
+  ],
+  [
+   "N",
+   "Month nine. It's a boy. Eight pounds. He has your jawline. And his first word: bro.",
+   {
+    "beat": 5
+   }
+  ]
+ ]
+}
