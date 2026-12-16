@@ -1,0 +1,72 @@
+{
+ "id": "85-homeboy-tattoo",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "You got your homeboy's name tattooed",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "That night was crazy. A tattoo shop. Fifty percent off. One thing led to another.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Next morning. His name. On your chest. In cursive. With a heart.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Day two. He got yours too. On his forehead.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Month two. You get in a fight. You get it covered up. With his face.",
+   {
+    "beat": 4
+   }
+  ]
+ ]
+}
