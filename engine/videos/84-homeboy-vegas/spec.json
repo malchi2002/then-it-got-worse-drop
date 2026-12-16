@@ -1,0 +1,72 @@
+{
+ "id": "84-homeboy-vegas",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "You married your homeboy in Vegas",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "That night in Vegas was crazy. Two buffets. One Elvis. One thing led to another.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Next morning. You both have rings. He already changed his last name on Instagram.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Month three. He wants date night. Every night. You haven't seen the boys in weeks.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "N",
+   "Month six. The divorce. He gets the house, the car, and full custody of your PS5.",
+   {
+    "beat": 4
+   }
+  ]
+ ]
+}
