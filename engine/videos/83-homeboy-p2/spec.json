@@ -1,0 +1,72 @@
+{
+ "id": "83-homeboy-p2",
+ "voices": {
+  "N": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "X": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "Y": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ],
+  "F": [
+   "el",
+   "9F4C8ztpNUmXkdDDbz3J",
+   {
+    "speed": 1.1
+   }
+  ]
+ },
+ "tail": 0.5,
+ "events": [
+  [
+   "N",
+   "Your homeboy's baby grew up",
+   {
+    "title": 1,
+    "beat": 0
+   }
+  ],
+  [
+   "N",
+   "Year one. The baby says bro before he says dad. Your homeboy cries for an hour.",
+   {
+    "beat": 1
+   }
+  ],
+  [
+   "N",
+   "Year eight. Parent teacher conference. The teacher asks which one of you is the mom. You both point at each other.",
+   {
+    "beat": 2
+   }
+  ],
+  [
+   "N",
+   "Year sixteen. He brings his homeboy home for dinner.",
+   {
+    "beat": 3
+   }
+  ],
+  [
+   "X",
+   "Bro. I think he's pregnant.",
+   {
+    "beat": 3
+   }
+  ]
+ ]
+}
